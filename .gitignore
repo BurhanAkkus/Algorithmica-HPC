@@ -1,0 +1,18 @@
+# Ignore every extensionless file (compiled benchmark executables).
+# Mechanism: ignore everything, re-include directories so git keeps
+# descending, then re-include anything containing a dot.
+*
+!*/
+!*.*
+
+# Re-ignore build artifacts that do have extensions. These must come
+# after the !*.* above, since the last matching rule wins.
+*.o
+*.so
+*.pyc
+
+.algorithmica/
+__pycache__/
+
+# Escape hatch: extensionless files worth tracking go here as !name
+# e.g. !Makefile

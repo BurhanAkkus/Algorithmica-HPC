@@ -1,0 +1,175 @@
+######## add8GlobalVariables ########
+== static ==
+acc=8000000000   ns/call=1.661
+acc=8000000000   ns/call=1.644
+acc=8000000000   ns/call=1.632
+acc=8000000000   ns/call=1.629
+acc=8000000000   ns/call=1.614
+== pie ==
+acc=8000000000   ns/call=1.654
+acc=8000000000   ns/call=1.637
+acc=8000000000   ns/call=1.624
+acc=8000000000   ns/call=1.643
+acc=8000000000   ns/call=1.627
+== fPic nopie==
+acc=8000000000   ns/call=1.619
+acc=8000000000   ns/call=1.630
+acc=8000000000   ns/call=1.628
+acc=8000000000   ns/call=1.638
+acc=8000000000   ns/call=1.647
+== dynamic ==
+acc=8000000000   ns/call=1.624
+acc=8000000000   ns/call=1.669
+acc=8000000000   ns/call=1.699
+acc=8000000000   ns/call=1.676
+acc=8000000000   ns/call=1.668
+######## addGlobalVariable ########
+== static ==
+acc=1000000000   ns/call=0.412
+acc=1000000000   ns/call=0.421
+acc=1000000000   ns/call=0.416
+acc=1000000000   ns/call=0.414
+acc=1000000000   ns/call=0.419
+== pie ==
+acc=1000000000   ns/call=0.411
+acc=1000000000   ns/call=0.416
+acc=1000000000   ns/call=0.425
+acc=1000000000   ns/call=0.420
+acc=1000000000   ns/call=0.429
+== fPic nopie==
+acc=1000000000   ns/call=0.413
+acc=1000000000   ns/call=0.424
+acc=1000000000   ns/call=0.415
+acc=1000000000   ns/call=0.413
+acc=1000000000   ns/call=0.405
+== dynamic ==
+acc=1000000000   ns/call=0.480
+acc=1000000000   ns/call=0.474
+acc=1000000000   ns/call=0.474
+acc=1000000000   ns/call=0.489
+acc=1000000000   ns/call=0.472
+######## modifyGlobalVariable ########
+== static ==
+acc=0   ns/call=1.377
+acc=0   ns/call=1.420
+acc=0   ns/call=1.395
+acc=0   ns/call=1.374
+acc=0   ns/call=1.371
+== pie ==
+acc=0   ns/call=0.417
+acc=0   ns/call=0.404
+acc=0   ns/call=0.416
+acc=0   ns/call=0.415
+acc=0   ns/call=0.409
+== fPic nopie==
+acc=0   ns/call=0.408
+acc=0   ns/call=0.414
+acc=0   ns/call=0.414
+acc=0   ns/call=0.418
+acc=0   ns/call=0.412
+== dynamic ==
+acc=0   ns/call=0.476
+acc=0   ns/call=0.482
+acc=0   ns/call=0.480
+acc=0   ns/call=0.478
+acc=0   ns/call=0.479
+######## modifyPaddedGlobalVariableInitializedPads ########
+== static ==
+acc=0   ns/call=1.417
+acc=0   ns/call=1.415
+acc=0   ns/call=1.417
+acc=0   ns/call=1.420
+acc=0   ns/call=1.426
+== pie ==
+acc=0   ns/call=0.414
+acc=0   ns/call=0.419
+acc=0   ns/call=0.422
+acc=0   ns/call=0.415
+acc=0   ns/call=0.421
+== fPic nopie==
+acc=0   ns/call=0.416
+acc=0   ns/call=0.415
+acc=0   ns/call=0.420
+acc=0   ns/call=0.415
+acc=0   ns/call=0.414
+== dynamic ==
+acc=0   ns/call=0.487
+acc=0   ns/call=0.486
+acc=0   ns/call=0.495
+acc=0   ns/call=0.483
+acc=0   ns/call=0.487
+######## modifyPaddedGlobalVariableUninitializedPads ########
+== static ==
+acc=0   ns/call=1.388
+acc=0   ns/call=1.383
+acc=0   ns/call=1.401
+acc=0   ns/call=1.400
+acc=0   ns/call=1.394
+== pie ==
+acc=0   ns/call=0.409
+acc=0   ns/call=0.417
+acc=0   ns/call=0.415
+acc=0   ns/call=0.408
+acc=0   ns/call=0.408
+== fPic nopie==
+acc=0   ns/call=0.413
+acc=0   ns/call=0.420
+acc=0   ns/call=0.412
+acc=0   ns/call=0.413
+acc=0   ns/call=0.411
+== dynamic ==
+acc=0   ns/call=0.481
+acc=0   ns/call=0.484
+acc=0   ns/call=0.476
+acc=0   ns/call=0.485
+acc=0   ns/call=0.478
+######## noOp ########
+== static ==
+acc=0   ns/call=0.282
+acc=0   ns/call=0.278
+acc=0   ns/call=0.282
+acc=0   ns/call=0.288
+acc=0   ns/call=0.277
+== pie ==
+acc=0   ns/call=0.275
+acc=0   ns/call=0.285
+acc=0   ns/call=0.282
+acc=0   ns/call=0.279
+acc=0   ns/call=0.284
+== fPic nopie==
+acc=0   ns/call=0.287
+acc=0   ns/call=0.294
+acc=0   ns/call=0.292
+acc=0   ns/call=0.294
+acc=0   ns/call=0.291
+== dynamic ==
+acc=0   ns/call=0.428
+acc=0   ns/call=0.426
+acc=0   ns/call=0.421
+acc=0   ns/call=0.427
+acc=0   ns/call=0.417
+######## touchTwoGlobalVariables ########
+== static ==
+acc=0   ns/call=1.349
+acc=0   ns/call=1.356
+acc=0   ns/call=1.344
+acc=0   ns/call=1.346
+acc=0   ns/call=1.357
+== pie ==
+acc=0   ns/call=0.645
+acc=0   ns/call=0.641
+acc=0   ns/call=0.617
+acc=0   ns/call=0.631
+acc=0   ns/call=0.614
+== fPic nopie==
+acc=0   ns/call=0.612
+acc=0   ns/call=0.607
+acc=0   ns/call=0.620
+acc=0   ns/call=0.614
+acc=0   ns/call=0.618
+== dynamic ==
+acc=0   ns/call=0.632
+acc=0   ns/call=0.631
+acc=0   ns/call=0.632
+acc=0   ns/call=0.626
+acc=0   ns/call=0.641
